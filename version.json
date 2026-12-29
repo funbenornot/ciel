@@ -1,11 +1,11 @@
 {
- "code": 18,
- "name": "2.8.1",
- "file": "Ciel-2.8.1.apk",
- "sha256": "fe41865950d785a678721eb3982e2e9d026aa2d3e48287997395a3e56673fbf9",
- "size": 278279,
+ "code": 19,
+ "name": "2.9",
+ "file": "Ciel-2.9.apk",
+ "sha256": "428a90b97cbefd6e7e714595a968c3577f0918ad8d34b662378a35fcfbd33948",
+ "size": 280259,
  "notes": [
-  "Première mise à jour reçue directement dans Ciel",
-  "Rien d'autre ne change par rapport à la 2.8"
+  "Nouvel écran « Gardez Ciel à jour » : le réglage à faire une fois pour continuer à recevoir les mises à jour",
+  "Il reste accessible dans Réglages, À propos"
  ]
 }
