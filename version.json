@@ -1,0 +1,11 @@
+{
+ "code": 18,
+ "name": "2.8.1",
+ "file": "Ciel-2.8.1.apk",
+ "sha256": "fe41865950d785a678721eb3982e2e9d026aa2d3e48287997395a3e56673fbf9",
+ "size": 278279,
+ "notes": [
+  "Première mise à jour reçue directement dans Ciel",
+  "Rien d'autre ne change par rapport à la 2.8"
+ ]
+}
